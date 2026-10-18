@@ -9,7 +9,7 @@ Completed as part of a Master of Business Analytics Capstone at Sunway Universit
 - **Random Forest Classifier:** 74.8% accuracy predicting a country's income group from its tax data
 - **Key finding:** Countries with a CIT-to-VAT ratio below ~0.23 show higher predicted business formation (SHAP threshold, stable across 20 model retrains)
 - **Top driver:** Personal income tax had the largest SHAP impact on business entry
-- The model captured the drops in new business formation during the 2008 Financial Crisis and COVID-19
+- The model picked up the 2020 COVID-19 dip in new business formation, though it under-predicted levels in the test years (2018–2022)
 
 Models were trained on 2017 and earlier and tested on 2018–2022, so each country's future is predicted from past data only.
 
