@@ -4,6 +4,8 @@ How do a country's tax choices affect how many new businesses start there? This 
 
 Completed as part of a Master of Business Analytics Capstone at Sunway University (May 2026).
 
+**Note:** The results below are from an earlier version of this analysis. The updated study uses stricter data preparation and validation, so its results differ: XGBoost R² = 0.65 vs 0.16 for OLS on 2018–2022 data, and no robust CIT-to-VAT threshold was found.
+
 ## Key Results
 - **XGBoost Regressor:** R² of 0.67 on unseen future years (2018–2022), a 177% improvement over the OLS baseline (R² 0.24)
 - **Random Forest Classifier:** 74.8% accuracy predicting a country's income group from its tax data
